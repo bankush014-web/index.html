@@ -1,0 +1,1071 @@
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowthSpark Media - Digital Marketing Experts | Fueling Your Brand with 10X ROI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #FF6B6B;
+            --secondary: #4ECDC4;
+            --dark: #1A1A2E;
+            --light: #F8F9FA;
+            --accent: #FFD166;
+            --shadow: 0 10px 20px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            color: var(--accent);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent);
+            transition: var(--transition);
+        }
+        
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(26, 26, 46, 0.7), rgba(26, 26, 46, 0.7)), 
+                        url('https://placehold.co/1920x1080/dddddd/1A1A2E?text=Digital+Marketing+Experts') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: fadeIn 1s ease;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--dark);
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(255, 209, 102, 0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 209, 102, 0.6);
+        }
+        
+        /* Packages Section */
+        .section {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: var(--secondary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .package-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .package-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .package-card.popular::before {
+            content: 'POPULAR';
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--accent);
+            color: var(--dark);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: 700;
+            z-index: 1;
+        }
+        
+        .package-header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .package-header h3 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+        
+        .package-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        
+        .package-price span {
+            font-size: 1rem;
+            font-weight: 400;
+        }
+        
+        .package-body {
+            padding: 30px;
+        }
+        
+        .package-features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+        
+        .package-features li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .package-features li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+        }
+        
+        .package-button {
+            display: block;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 12px 0;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            margin-top: 20px;
+        }
+        
+        .package-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(78, 205, 196, 0.4);
+        }
+        
+        /* Ads Packages - New Section */
+        .ads-packages {
+            background: linear-gradient(135deg, var(--dark), #16213E);
+            color: white;
+        }
+        
+        .ads-packages .section-title h2 {
+            color: var(--accent);
+        }
+        
+        .ads-packages .package-card {
+            background: rgba(255,255,255,0.1);
+            color: white;
+            backdrop-filter: blur(10px);
+        }
+        
+        .ads-packages .package-header {
+            background: rgba(255,255,255,0.1);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .ads-packages .package-features li::before {
+            color: var(--accent);
+        }
+        
+        .ads-packages .package-button {
+            background: var(--accent);
+            color: var(--dark);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background-color: white;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '\201C';
+            font-family: Georgia, serif;
+            font-size: 5rem;
+            color: rgba(78, 205, 196, 0.1);
+            position: absolute;
+            top: 10px;
+            left: 10px;
+        }
+        
+        .testimonial-content {
+            position: relative;
+            margin-bottom: 20px;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+        }
+        
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .author-info span {
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+        
+        /* Portfolio */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .portfolio-item {
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            height: 250px;
+        }
+        
+        .portfolio-item img { /* Updated to target img */
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(26, 26, 46, 0.8), transparent);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+        
+        .portfolio-item:hover img { /* Updated to target img */
+            transform: scale(1.1);
+        }
+        
+        .portfolio-overlay h3 {
+            color: white;
+            margin-bottom: 10px;
+            transform: translateY(20px);
+            transition: var(--transition);
+        }
+        
+        .portfolio-overlay p {
+            color: rgba(255,255,255,0.8);
+            transform: translateY(20px);
+            transition: var(--transition);
+        }
+        
+        .portfolio-item:hover .portfolio-overlay h3,
+        .portfolio-item:hover .portfolio-overlay p {
+            transform: translateY(0);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+            position: relative;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background: var(--secondary);
+            bottom: -8px;
+            left: 0;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            margin-right: 15px;
+            color: white;
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+            }
+            
+            nav ul li {
+                margin-left: 15px;
+                margin-right: 15px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            line-height: 60px;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Contact Form */
+        .contact-form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form-container .form-group {
+            margin-bottom: 20px;
+        }
+
+        .contact-form-container label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .contact-form-container input[type="text"],
+        .contact-form-container input[type="email"],
+        .contact-form-container textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .contact-form-container input[type="text"]:focus,
+        .contact-form-container input[type="email"]:focus,
+        .contact-form-container textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .contact-form-container button {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .contact-form-container button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <span>GrowthSpark Media</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#ads">Ads Packages</a></li>
+                    <li><a href="#testimonials">Results</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Ignite Your Digital Growth</h1>
+            <p>We craft high-performing social media campaigns that drive real results for your business. From startups to established brands, we help you stand out online.</p>
+            <a href="#services" class="cta-button">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Premium Services</h2>
+            </div>
+            <div class="packages-grid">
+                <!-- Starter Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Starter Package</h3>
+                        <div class="package-price">$1500 <span>/ 3 months</span></div>
+                    </div>
+                    <div class="package-body">
+                        <p>Perfect for businesses starting their social media journey</p>
+                        <ul class="package-features">
+                            <li>Social Media Strategy Session</li>
+                            <li>Content Planning Calendar</li>
+                            <li>12 High-Quality Posts/Month</li>
+                            <li>4 Stories/Reels per Week</li>
+                            <li>Basic Profile Optimization</li>
+                            <li>Monthly Performance Report</li>
+                            <li>Community Management</li>
+                        </ul>
+                        <a href="#contact" class="package-button">Get Started</a>
+                    </div>
+                </div>
+                
+                <!-- Super Package -->
+                <div class="package-card popular">
+                    <div class="package-header">
+                        <h3>Super Package</h3>
+                        <div class="package-price">$2500 <span>/ 3 months</span></div>
+                    </div>
+                    <div class="package-body">
+                        <p>Our most popular package for serious growth</p>
+                        <ul class="package-features">
+                            <li>All Starter Features Plus:</li>
+                            <li>18 High-Quality Posts/Month</li>
+                            <li>Daily Stories/Reels</li>
+                            <li>Advanced Profile Optimization</li>
+                            <li>2 Paid Ad Campaigns</li>
+                            <li>A/B Testing Strategy</li>
+                            <li>Bi-Weekly Strategy Calls</li>
+                            <li>Detailed Analytics Dashboard</li>
+                        </ul>
+                        <a href="#contact" class="package-button">Choose This Plan</a>
+                    </div>
+                </div>
+                
+                <!-- Premium Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Premium Package</h3>
+                        <div class="package-price">$5000 <span>/ 3 months</span></div>
+                    </div>
+                    <div class="package-body">
+                        <p>Comprehensive solution for maximum impact</p>
+                        <ul class="package-features">
+                            <li>All Super Features Plus:</li>
+                            <li>24 High-Quality Posts/Month</li>
+                            <li>Video Content Creation</li>
+                            <li>5 Paid Ad Campaigns</li>
+                            <li>Custom Graphics & Branding</li>
+                            <li>Influencer Collaborations</li>
+                            <li>Weekly Optimization Calls</li>
+                            <li>Dedicated Account Manager</li>
+                            <li>Priority Support</li>
+                        </ul>
+                        <a href="#contact" class="package-button">Go Premium</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ads Packages Section -->
+    <section id="ads" class="section ads-packages">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ads Management Packages</h2>
+                <p>Specialized solutions to amplify your reach and conversions</p>
+            </div>
+            <div class="packages-grid">
+                <!-- Starter Ads Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Starter Ads</h3>
+                        <div class="package-price">$200 <span>/ month</span></div>
+                    </div>
+                    <div class="package-body">
+                        <p>Perfect for testing the ad waters</p>
+                        <ul class="package-features">
+                            <li>1 Platform (FB/IG or Google)</li>
+                            <li>2 Ad Campaigns per Month</li>
+                            <li>Basic Targeting Setup</li>
+                            <li>Ad Creative Suggestions</li>
+                            <li>Weekly Performance Report</li>
+                            <li>Up to $1,000 Ad Spend</li>
+                        </ul>
+                        <a href="#contact" class="package-button">Start Advertising</a>
+                    </div>
+                </div>
+                
+                <!-- Growth Ads Package -->
+                <div class="package-card popular">
+                    <div class="package-header">
+                        <h3>Growth Ads</h3>
+                        <div class="package-price">$400 <span>/ month</span></div>
+                    </div>
+                    <div class="package-body">
+                        <p>Serious growth for scaling businesses</p>
+                        <ul class="package-features">
+                            <li>2 Platforms (FB + IG or Google + IG)</li>
+                            <li>5 Ad Campaigns per Month</li>
+                            <li>Advanced Targeting</li>
+                            <li>A/B Testing (Multiple Ad Variations)</li>
+                            <li>Weekly Optimization + Report</li>
+                            <li>Up to $3,000 Ad Spend</li>
+                            <li>Landing Page Review</li>
+                        </ul>
+                        <a href="#contact" class="package-button">Accelerate Growth</a>
+                    </div>
+                </div>
+                
+                <!-- Premium Ads Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Premium Ads</h3>
+                        <div class="package-price">$700 <span>/ month</span></div>
+                    </div>
+                    <div class="package-body">
+                        <p>Comprehensive advertising solution</p>
+                        <ul class="package-features">
+                            <li>All Platforms (FB, IG & Google)</li>
+                            <li>8–10 Ad Campaigns per Month</li>
+                            <li>Advanced Audience Targeting</li>
+                            <li>Retargeting Strategies</li>
+                            <li>Weekly Strategy Call</li>
+                            <li>Detailed Reporting</li>
+                            <li>Up to $5,000 Ad Spend</li>
+                            <li>Conversion Tracking Setup</li>
+                            <li>Custom Creative Development</li>
+                        </ul>
+                        <a href="#contact" class="package-button">Maximize ROI</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Client Success Stories</h2>
+                <p>See how we've helped businesses like yours achieve remarkable growth</p>
+            </div>
+            <div class="testimonial-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"GrowthSpark Media took our Instagram from 500 to 15,000 followers in just 6 months. Our engagement rates tripled and we're consistently getting new customers from social media."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://placehold.co/100x100/1A1A2E/FFFFFF?text=UKA" alt="CEO of UKA Business smiling in professional attire">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>CEO, UKA Business</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Our ad campaigns with GrowthSpark Media have a 5.2x ROI. They understand our target audience better than we do! Worth every penny of our $700/month investment."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://placehold.co/100x100/1A1A2E/FFFFFF?text=Cafe" alt="Owner of Local Cafe posing in front of coffee shop">
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Owner, Local Cafe</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"From zero social media presence to generating 35% of our sales from Instagram. The team's creative content and strategic approach is simply unmatched in the industry."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://placehold.co/100x100/1A1A2E/FFFFFF?text=Fitness" alt="Fitness Studio manager in workout clothes">
+                        </div>
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Manager, Fitness Studio</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The premium package transformed our digital presence. We've seen a 200% increase in website traffic and 40% more leads compared to last year. Absolute game-changer!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://placehold.co/100x100/1A1A2E/FFFFFF?text=Tech" alt="Tech Startup founder in modern office">
+                        </div>
+                        <div class="author-info">
+                            <h4>David Wilson</h4>
+                            <span>Founder, Tech Startup</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Our Google Ads conversion rate improved from 2.1% to 5.8% after just one month with GrowthSpark Media. Their optimization skills are worth every dollar we invest."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://placehold.co/100x100/1A1A2E/FFFFFF?text=Ecom" alt="E-commerce store owner in warehouse">
+                        </div>
+                        <div class="author-info">
+                            <h4>Lisa Thompson</h4>
+                            <span>Owner, E-commerce Store</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"What impressed me most was how they tailor strategies to our specific business needs. The $2500 Super Package delivered results we never thought possible on social media."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://placehold.co/100x100/1A1A2E/FFFFFF?text=US" alt="US Small Business owner in retail store">
+                        </div>
+                        <div class="author-info">
+                            <h4>James Peterson</h4>
+                            <span>Owner, US Small Business</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Work</h2>
+                <p>Some of our recent successful campaigns across different industries</p>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1: Restaurant (UK Client) -->
+                <div class="portfolio-item">
+                    <img src="https://www.motransports.co.uk/wp-content/uploads/2025/02/Top-Rated-Restaurants-in-Bristol-for-Students-Families-and-Professionals.png" alt="Image of a top-rated restaurant in Bristol, UK, suitable for students, families, and professionals">
+                    <div class="portfolio-overlay">
+                        <h3>UK Restaurant Instagram Boost</h3>
+                        <p>Increased table bookings by 250% with Instagram Reels and targeted ads.</p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2: Salon (UK Client) -->
+                <div class="portfolio-item">
+                    <img src="https://i.pinimg.com/736x/1c/85/6b/1c856bf2eb6afa8a0c5ba50a5a29a58a.jpg" alt="Stylish hair salon interior with a client getting a haircut, showcasing beauty services">
+                    <div class="portfolio-overlay">
+                        <h3>Glamorous UK Salon Ads</h3>
+                        <p>Boosted salon appointments by 180% through Facebook & Instagram ads.</p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3: Real Estate Agent (US Client) -->
+                <div class="portfolio-item">
+                    <img src="https://img.pikbest.com/origin/06/39/71/66fpIkbEsTbsn.jpg!bw700" alt="Social media ad campaign for property listings with engagement dashboard visuals for a US Real Estate Agent">
+                    <div class="portfolio-overlay">
+                        <h3>US Real Estate Property Marketing</h3>
+                        <p>Generated 120+ qualified leads for a US Realtor in 60 days.</p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4: Credit Repair (US Client) -->
+                <div class="portfolio-item">
+                    <img src="https://images.moneycontrol.com/static-mcnews/2024/01/Best-Credit-Repair-Services-1.jpg?impolicy=website&width=1600&height=900" alt="Image representing credit repair services with financial documents and a positive outlook">
+                    <div class="portfolio-overlay">
+                        <h3>US Credit Repair Trust Ads</h3>
+                        <p>Built trust in the US market with 10x ROI ad campaigns for a credit repair business.</p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 5: E-commerce Brand -->
+                <div class="portfolio-item">
+                    <img src="https://www.slideteam.net/wp/wp-content/uploads/2024/01/4-8.jpg" alt="E-commerce sales dashboard showing growth metrics and customer engagement">
+                    <div class="portfolio-overlay">
+                        <h3>E-commerce Sales Growth</h3>
+                        <p>Scaled e-commerce sales with Facebook & Instagram ads delivering <b>10x ROI</b>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get in Touch</h2>
+                <p>Ready to ignite your digital growth? Contact us today!</p>
+            </div>
+            <div class="contact-form-container">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessName">Business Name</label>
+                        <input type="text" id="businessName" name="businessName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessLocation">Business Location</label>
+                        <input type="text" id="businessLocation" name="businessLocation" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessCategory">Category of Business</label>
+                        <input type="text" id="businessCategory" name="businessCategory" required>
+                    </div>
+                    <button type="submit">Send to WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-column">
+                <h3>GrowthSpark Media</h3>
+                <p>Your partner in digital marketing success. We help businesses shine online.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#ads">Ads Packages</a></li>
+                    <li><a href="#testimonials">Results</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Houston, USA</p>
+                <p><i class="fas fa-phone"></i> +91 8447213753</p>
+                <p><i class="fas fa-envelope"></i> info@growthsparkmedia.shop</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 GrowthSpark Media. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918447213753?text=Hello%20GrowthSpark%20Media,%20I%20want%20to%20grow%20my%20business%20with%20your%20SMM%20services." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const fullName = document.getElementById('fullName').value;
+            const businessName = document.getElementById('businessName').value;
+            const businessLocation = document.getElementById('businessLocation').value;
+            const businessCategory = document.getElementById('businessCategory').value;
+
+            const message = `Hello GrowthSpark Media, I'd like to inquire about your services.%0A%0A` +
+                            `Full Name: ${fullName}%0A` +
+                            `Business Name: ${businessName}%0A` +
+                            `Business Location: ${businessLocation}%0A` +
+                            `Category of Business: ${businessCategory}%0A%0A` +
+                            `I want to grow my business with your SMM services.`;
+
+            const whatsappLink = `https://wa.me/918447213753?text=${message}`;
+            window.open(whatsappLink, '_blank');
+
+            // Optionally, clear the form after submission
+            document.getElementById('contactForm').reset();
+        });
+    </script>
+</body>
+</html>
+```
